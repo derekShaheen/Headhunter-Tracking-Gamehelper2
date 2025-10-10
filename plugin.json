@@ -3,7 +3,7 @@
   "name": "Headhunter Tracking",
   "version": "1.0.0",
   "apiVersion": "1.0.0",
-  "author": "skrip",
+  "author": "Skrip",
   "description": "Monitors the stacks when using Headhunter with a visual display",
   "license": "GPLv3",
   "entry": "HeadhunterTracking.dll",
