@@ -1,0 +1,17 @@
+{
+  "id": "com.skrip.StolenBuffTracker",
+  "name": "Headhunter Tracking",
+  "version": "1.0.0",
+  "apiVersion": "1.0.0",
+  "author": "skrip",
+  "description": "Monitors the stacks when using Headhunter with a visual display",
+  "license": "GPLv3",
+  "entry": "HeadhunterTracking.dll",
+  "icon": "icons/logo.png",
+  "homepage": "https://github.com/derekShaheen/Headhunter-Tracking-Gamehelper2",
+  "distribution": {
+    "type": "github-release",
+    "assetMatch": "*.zip",
+    "preferPrerelease": false
+  }
+}
